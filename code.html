@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9faff;
+      color: #222;
+      line-height: 1.6;
+    }
+    a {
+      color: #0077cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Header / Hero */
+    header {
+      text-align: center;
+      padding: 50px 20px 40px;
+      background: linear-gradient(135deg, #004080, #00aaff);
+      color: white;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+    header p {
+      font-size: 1.2rem;
+      font-weight: 500;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.4;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 60px;
+    }
+    section h2 {
+      color: #004080;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #00aaff;
+      padding-bottom: 5px;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+
+    /* Skills list */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .skill {
+      background: #e1f0ff;
+      color: #004080;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      user-select: none;
+      transition: background-color 0.3s ease;
+    }
+    .skill:hover {
+      background-color: #00aaff;
+      color: white;
+      cursor: default;
+    }
+
+    /* About Me details */
+    .about-me p {
+      max-width: 800px;
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    /* Education & Experience lists */
+    .edu-exp-list {
+      max-width: 800px;
+      margin-top: 10px;
+    }
+    .edu-exp-item {
+      margin-bottom: 20px;
+    }
+    .edu-exp-item h3 {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0077cc;
+      margin-bottom: 4px;
+    }
+    .edu-exp-item span {
+      display: block;
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 5px;
+      font-style: italic;
+    }
+    .edu-exp-item p {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+      .skills-list {
+        justify-content: center;
+      }
+      .skill {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img src="https://i.pravatar.cc/150" alt="Professional Photo" />
+      <h1>John Doe</h1>
+      <p>Passionate Web Developer | Creating responsive and user-friendly websites with modern technologies.</p>
+    </header>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">REST APIs</div>
+      </div>
+    </section>
+
+    <section id="about-me">
+      <h2>About Me</h2>
+      <div class="about-me">
+        <p>I'm John Doe, a dedicated web developer with over 3 years of experience building high-quality websites and web applications. I specialize in front-end technologies, creating engaging user experiences and responsive designs.</p>
+
+        <div class="edu-exp-list">
+          <h3>Education</h3>
+          <div class="edu-exp-item">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <span>University of XYZ, 2015 - 2019</span>
+            <p>Graduated with honors, focusing on web development and software engineering.</p>
+          </div>
+        </div>
+
+        <div class="edu-exp-list">
+          <h3>Professional Experience</h3>
+          <div class="edu-exp-item">
+            <h3>Frontend Developer at Tech Solutions</h3>
+            <span>June 2019 - Present</span>
+            <p>Building responsive websites, optimizing UI, collaborating with designers and backend developers to deliver seamless user experiences.</p>
+          </div>
+          <div class="edu-exp-item">
+            <h3>Intern at Web Creators Inc.</h3>
+            <span>Jan 2018 - May 2019</span>
+            <p>Assisted in developing landing pages, bug fixing, and learning best coding practices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
